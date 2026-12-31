@@ -1,6 +1,6 @@
 module github.com/raviqqe/gherkin-format
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/cucumber/gherkin/go/v27 v27.0.0
@@ -15,5 +15,5 @@ require (
 	github.com/clipperhouse/uax29/v2 v2.2.0 // indirect
 	github.com/gofrs/uuid v4.3.1+incompatible // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
